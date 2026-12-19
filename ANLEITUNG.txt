@@ -1,0 +1,26 @@
+PARA ADMIN v1.0.0 - Minecraft 26.2
+
+Mit dieser Mod verwaltest du, wer Para Styles nutzen darf. Oeffnen: Taste U (aenderbar unter Steuerung).
+
+ERSTES MAL
+  Der Lizenz-Server muss laufen (Ordner "server", ANLEITUNG-SERVER.txt).
+  Beim ersten Oeffnen: Server-Adresse + Admin-Passwort (ADMIN_TOKEN) eintragen -> "Speichern & testen".
+
+MENUE
+  Suche           filtert nach Namen
+  Alle / Nutzer   Alle = alle eingetragenen Namen, Nutzer = nur die, die auf AN stehen
+  Only online     zeigt nur Spieler, die gerade Minecraft mit Para Styles offen haben
+  AN/AUS          Zugang sofort ein-/ausschalten
+  Key             neuen Key erzeugen (alter wird ungueltig) - nochmal klicken zum Bestaetigen
+  x               Spieler entfernen - nochmal klicken zum Bestaetigen
+  + Hinzufuegen   Minecraft-Namen eingeben -> Key erscheint einmalig -> "Kopieren" -> verschicken
+
+Punkt-Farben: gruen = online, grau = offline, rot = ausgeschaltet. Gelb "noch nicht aktiviert" = Key noch nicht eingegeben.
+
+WICHTIG
+  - Gib diese Mod NIEMANDEM weiter und lade sie nicht in ein oeffentliches Repository/Release.
+  - Das Admin-Passwort steht in config/para_admin.json auf deinem PC.
+
+BAUEN
+  Projekt in ein (privates) GitHub-Repo, Actions -> "Para Admin bauen" -> Artifact "para-admin-jar".
+  Die JAR in den mods-Ordner (mit Fabric Loader + Fabric API fuer 26.2).
